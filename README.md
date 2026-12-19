@@ -45,7 +45,7 @@ A personal AI assistant built in Python, aimed at a smooth desktop experience.
 | RRK Study 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **80%** | Real lessons, and testing the new version on a phone |
 | CCMT Portal 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **80%** | Putting it online; the Fees page |
 | [A.N.G.E.L](https://github.com/reshamkumar8899-droid/ANGEL-V1) | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ | **75%** | Avatar arm movement, avatar and voice files |
-| Realm Tier Lists 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **80%** | Site is live; new database and the Discord bot next |
+| Realm Tier Lists 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **90%** | Live with its PostgreSQL database; Discord bot next |
 | [SP Gamer Tournaments](https://github.com/reshamkumar8899-droid/profile) | 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜ | **25%** | Making the buttons and links work |
 | [Steal an Egg mod](https://github.com/reshamkumar8899-droid/stealtheegg) | 🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ | **15%** | Making it build; textures, nests and guards |
 | [Minecraft AI Bot](https://github.com/reshamkumar8899-droid/Minecraft-AI-Bot-) | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | **0%** | Everything, not started yet |
