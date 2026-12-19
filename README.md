@@ -35,6 +35,25 @@ A personal AI assistant built in Python, aimed at a smooth desktop experience.
 
 ---
 
+## 📊 Project Status
+
+| Project | Progress | | Status |
+|:--|:--|--:|:--|
+| [Profile page](https://github.com/reshamkumar8899-droid/reshamkumar8899-droid) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | **100%** | Done |
+| [Shorts Studio](https://github.com/reshamkumar8899-droid/RRK-Short-Clip) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **95%** | All features built; phone link last |
+| [Minecraft AFK Bot](https://github.com/reshamkumar8899-droid/minecraft-afk-bot) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **95%** | All features built; live server test left |
+| RRK Study 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **80%** | Server live; lessons and phone test next |
+| CCMT Portal 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **80%** | Works; going online and Fees page next |
+| [A.N.G.E.L](https://github.com/reshamkumar8899-droid/ANGEL-V1) | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ | **75%** | Avatar movement, avatar and voice files next |
+| Realm Tier Lists 🔒 | 🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜ | **40%** | Build and database being fixed |
+| [SP Gamer Tournaments](https://github.com/reshamkumar8899-droid/profile) | 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜ | **25%** | Design done; buttons and pages next |
+| [Steal an Egg mod](https://github.com/reshamkumar8899-droid/stealtheegg) | 🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ | **15%** | Build, textures, nests and guards next |
+| [Minecraft AI Bot](https://github.com/reshamkumar8899-droid/Minecraft-AI-Bot-) | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ | **0%** | Not started |
+
+🔒 = private project · updated December 2026
+
+---
+
 ## 🛠️ I Code With
 
 <div align="center">
