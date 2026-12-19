@@ -42,7 +42,7 @@ A personal AI assistant built in Python, aimed at a smooth desktop experience.
 | [Profile page](https://github.com/reshamkumar8899-droid/reshamkumar8899-droid) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | **100%** | Nothing, it's done |
 | [Shorts Studio](https://github.com/reshamkumar8899-droid/RRK-Short-Clip) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **95%** | Phone link |
 | [Minecraft AFK Bot](https://github.com/reshamkumar8899-droid/minecraft-afk-bot) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **95%** | Testing on a real server, a hosting site and Discord |
-| RRK Study 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **80%** | Real lessons, and testing the new version on a phone |
+| RRK Study 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **90%** | Real lessons (the app and server are live and tested) |
 | CCMT Portal 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **80%** | Putting it online; the Fees page |
 | [A.N.G.E.L](https://github.com/reshamkumar8899-droid/ANGEL-V1) | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ | **75%** | Avatar arm movement, avatar and voice files |
 | Realm Tier Lists 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | **100%** | Live: 3D site with light/dark mode, admin page and Discord bot |
