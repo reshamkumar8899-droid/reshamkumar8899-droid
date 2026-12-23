@@ -42,9 +42,9 @@ A personal AI assistant built in Python, aimed at a smooth desktop experience.
 | [Profile page](https://github.com/reshamkumar8899-droid/reshamkumar8899-droid) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | **100%** | Nothing, it's done |
 | [Shorts Studio](https://github.com/reshamkumar8899-droid/RRK-Short-Clip) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **95%** | Phone link |
 | [Minecraft AFK Bot](https://github.com/reshamkumar8899-droid/minecraft-afk-bot) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **95%** | Testing on a real server, a hosting site and Discord |
+| [A.N.G.E.L](https://github.com/reshamkumar8899-droid/ANGEL-V1) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ | **95%** | Everyday voice testing, installing on a brand new PC |
 | Launch Your Friend Simulator 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **85%** | Opening it to all players (only testers can play now); coin packs |
 | CCMT Portal 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜ | **80%** | Putting it online; the Fees page |
-| [A.N.G.E.L](https://github.com/reshamkumar8899-droid/ANGEL-V1) | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ | **75%** | Avatar arm movement, avatar and voice files |
 | Realm Tier Lists 🔒 | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | **100%** | Live: 3D site with light/dark mode, admin page and Discord bot |
 | [RRK Study App](https://github.com/reshamkumar8899-droid/RRK-Study-App) | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 | **100%** | Nothing, it's done |
 
